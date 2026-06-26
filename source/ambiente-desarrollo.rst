@@ -106,7 +106,7 @@ Raylib-cs
 ---------
 
 Una vez instalada la librería podemos agregar los bindings de C# del proyecto 
-`Raylib-cs https://github.com/raylib-cs/raylib-cs>`, podemos instalarlo al 
+`Raylib-cs <https://github.com/raylib-cs/raylib-cs>`, podemos instalarlo al 
 crear nuestro proyecto utilizando `NuGet`.
 
 Vamos a crear un proyecto de prueba. Crea un directorio para tu proyecto y agrega 

@@ -27,7 +27,7 @@ encapsulamiento, herencia y polimorfismo.
 
 Durante el curso utilizaremos varias referencias bibliográficas,
 una de ellas es el excelente libro de *Game Programming Patterns* de Robert Nystrom,
-quien amablemente lo ha publicado `en línea <https://gameprogrammingpatterns.com/contents.html`_. 
+quien amablemente lo ha publicado `en línea <https://gameprogrammingpatterns.com/contents.html>`_. 
 
 .. toctree::
    :maxdepth: 2
