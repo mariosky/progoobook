@@ -6,7 +6,7 @@
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
-project = 'Progamación Orientada a Objetos'
+project = 'Apuntes de Progamación Orientada a Objetos'
 copyright = '2026, Mario García Valdez'
 author = 'Mario García Valdez'
 
